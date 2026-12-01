@@ -758,3 +758,6 @@
 109454	https://hackerone.com/aegean_airlines_vdp	Aegean Airlines Vulnerability Disclosure	aegean_airlines_vdp
 114479	https://hackerone.com/xp_inc_vdp	XP Inc Vulnerability Disclosure	xp_inc_vdp
 114005	https://hackerone.com/smartsheet_vdp	Smartsheet (VDP)	smartsheet_vdp
+116309	https://hackerone.com/gcash_vdp	GCash Vulnerability Disclosure	gcash_vdp
+96172	https://hackerone.com/coupang	Coupang	coupang
+62739	https://hackerone.com/anker	Anker	anker
