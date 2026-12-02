@@ -761,3 +761,5 @@
 116309	https://hackerone.com/gcash_vdp	GCash Vulnerability Disclosure	gcash_vdp
 96172	https://hackerone.com/coupang	Coupang	coupang
 62739	https://hackerone.com/anker	Anker	anker
+55782	https://hackerone.com/corporatetools	Corporate Tools	corporatetools
+114051	https://hackerone.com/anthropic-model-safety	Anthropic Model Safety	anthropic-model-safety
