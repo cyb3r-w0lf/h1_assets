@@ -763,3 +763,4 @@
 62739	https://hackerone.com/anker	Anker	anker
 55782	https://hackerone.com/corporatetools	Corporate Tools	corporatetools
 114051	https://hackerone.com/anthropic-model-safety	Anthropic Model Safety	anthropic-model-safety
+61	https://hackerone.com/spacexsi	X / xAI	spacexsi
